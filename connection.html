@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подключение</title>
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/modal.css">
+    <link rel="stylesheet" href="styles/connection.css">
+</head>
+<body>
+    <header>
+        <ul>
+            <li class="header-menu">
+                <a href="index.html" class="header-logo">Интеграция</a>
+                <input type="checkbox" id="burger-menu">
+                <label class="menu-label" for="burger-menu">
+                    <span></span>
+                </label>
+            </li>
+            <li>
+                <nav>
+                    <ul class="header-nav">
+                        <li>
+                            <a href="index.html">Главная</a>
+                        </li>
+                        <li>
+                            <a href="rent_out.html">Сдать жилье</a>
+                        </li>
+                        <li>
+                            <a href="contacts.html">Контактная информация</a>
+                        </li>
+                        <li>
+                            <a href="documents.html">Документы</a>
+                        </li>
+                        <li>
+                            <a class="active" href="connection.html">Способ оплаты</a>
+                        </li>
+                        <li>
+                            <a href="reviews.html">Отзывы</a>
+                        </li>
+                    </ul>
+                </nav>
+            </li>
+            <li>
+                <a href="tel:+79623177034" class="header-phone">+79623177034</a>
+            </li>
+            <li>
+                <a href="account.html" class="profile_icon">
+                    <img src="img/profile_icon.svg" alt="profile_icon">
+                    <span>Личный кабинет</span>
+                </a>
+            </li>
+        </ul>
+    </header>
+    <main>
+        <section class="connection">
+            <div class="connection-container">
+                <h2 class="section-title">Как вы можете стать нашим клиентом?</h2>
+                <ul class="connection-list">
+                    <li>Позвонить в службу поддержки клиентов по номеру +79623177034 и получить консультацию о подключении</li>
+                    <li>Перевеcти денежные средства на электронный счет компании или заплатить наличными в ближайшем отделении банка</li>
+                    <li>Cообщить об оплате своему персональному менеджеру либо cлужбе поддержки клиентов по номеру +79623177034</li>
+                </ul>
+            </div>
+        </section>
+        <section class="payment">
+            <div class="payment-container">
+                <h2 class="section-title">Выберите способ оплаты</h2>
+                <div class="payment-content">
+                    <div class="payment-item">
+                        <p class="payment-way">
+                            Способ оплаты №1
+                        </p>
+                        <img src="img/qrcode.png" alt="" class="payment-qr">
+                        <p class="payment-contract">
+                            Оплачивая, Вы принимаете условия 
+                            <a href="files/Договор-оферты.pdf" target="_blank"  class="payment-contract-link">Договора оферты</a>
+                        </p>
+                    </div>
+                    <div class="payment-item">
+                        <div class="payment-item-content">
+                            <a href="" onclick="openModal(event, 'payment_way')">Способ оплаты</a>
+                            <a href="" onclick="openModal(event, 'refund')">Способ возврата</a>
+                            <a href="" onclick="openModal(event, 'services')">Способ предоставления услуги</a>
+                            <a href="" onclick="openModal(event, 'payment')">Оплата</a>
+                            <a href="" onclick="openModal(event, 'notes')">Что нужно знать</a>
+                            <a href="" onclick="openModal(event, 'account_payment')">Оплата по счету</a>
+                            <a href="" onclick="openModal(event, 'requisites')">Реквизиты организации</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="partners">
+            <img src="img/payment_partners.png" alt="payment_partners" class="payment_partners">
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <ul class="footer-list">
+                <li>
+                    <h2 class="footer-logo">Интеграция</h2>
+                </li>
+                <li>
+                    <nav class="footer-nav">
+                        <ul class="footer-nav-list">
+                            <li>
+                                <a href="index.html">Главная</a>
+                            </li>
+                            <li>
+                                <a href="rent_out.html">Сдать жилье</a>
+                            </li>
+                            <li>
+                                <a href="contacts.html">Контактная информация</a>
+                            </li>
+                            <li>
+                                <a href="documents.html">Документы</a>
+                            </li>
+                            <li>
+                                <a href="connection.html">Способ оплаты</a>
+                            </li>
+                            <li>
+                                <a href="reviews.html">Отзывы</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </li>
+                <li>
+                    <a class="footer-mail" href="mailto:otdel.pretenzionnyy@bk.ru">
+                        <img src="img/mail.svg" alt="">
+                    </a>
+                    <a class="footer-whatsapp" href="https://api.whatsapp.com/send?phone=79655202887">
+                        <img src="img/whatsapp.svg" alt="">
+                    </a>
+                    <a class="footer-phone" href="tel:+79623177034">
+                        <img src="img/phone.svg" alt="">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+    <div class="modal" id="payment_way" onclick="closeModal(event, 'payment_way')">
+        <div class="modal-content" onclick="stopAscoat(event)">
+            <div class="modal-area">
+                <p class="modal-text">Способ оплаты №1 - На сайте Сервиса поиска жилья, через вкладку подключение по номеру вашего договора
+                </p>
+                <p class="modal-text">Способ оплаты №2 - На реквизиты юридического лица - инструкцию по оплате можно запросить у Вашего менеджера
+                </p>
+                <button class="modal-button" onclick="closeModal(event, 'payment_way')">ок</button>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="refund" onclick="closeModal(event, 'refund')">
+        <div class="modal-content" onclick="stopAscoat(event)">
+            <div class="modal-area">
+                <p class="modal-text">Возврат результата оказания услуги не предусмотрен в связи с тем, что в процессе оказания услуги не происходит передача каких-либо материальных ценностей в собственность Заказчика. Услуга приносит пользу Заказчику только в период ее оказания. С момента передачи Заказчика логина и пароля от доступа к сайту потребительская ценность услуги утрачивается.
+                    Период отмены услуги не предусмотрен. 
+                    Возврат денежных средств (стоимости услуги) осуществляется исключительно в случаях (Договор п. 5.5, 6.1, 6.2, 6.4):
+                    - неоказания услуги;
+                    - оказания услуги ненадлежащего качества;
+                </p>
+                <button class="modal-button" onclick="closeModal(event, 'refund')">ок</button>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="services" onclick="closeModal(event, 'services')">
+        <div class="modal-content" onclick="stopAscoat(event)">
+            <div class="modal-area">
+                <p class="modal-text">Клиенту направляется договор на оказание услуг (так же с шаблоном договора можно ознакомится во вкладке "Подключение" - окно где клиент вводит номер договора при оплате за услуги компании). Если вопросов по договору нет и клиенту все понятно, то менеджер направляет реквизиты для оплаты услуг в зависимости от возможностей клиента. После оплаты услуг компании клиенту автоматически на номер телефона поступает логин и пароль от доступа в личный кабинет. Авторизовавшись на сайте, клиент получает доступ ко всем актуальным предложениям от собственника по его критериям через вкладку "Снять жилье". Срок действия договора и доступ к сайту предоставляется в течение 30 календарных дней.</p>
+                <button class="modal-button" onclick="closeModal(event, 'services')">ок</button>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="payment" onclick="closeModal(event, 'payment')">
+        <div class="modal-content" onclick="stopAscoat(event)">
+            <div class="modal-area">
+                <p class="modal-text">
+                    Для вашего удобства мы используем различные системы оплаты заказов:
+                    <ul class="payment-info modal-text">
+                        <li>1. Оплата наличными или банковской картой при получении заказа в магазине.</li>
+                        <li>2. Оплата счета через банк.</li>
+                        <li>3. Онлайн оплата заказа на сайте (оплата происходит через платежный шлюз ПАО "СБЕРБАНК").</li>
+                    </ul>
+                </p>
+                <p class="modal-text">
+                    Оплата банковской картой
+                    К оплате принимаются все виды платежных карточек VISA, за исключением Visa Electron. В большинстве случаев карта Visa Electron не применима для оплаты через интернет, за исключением карт, выпущенных отдельными банками. О возможность оплаты картой Visa Electron вам нужно выяснять у банка-эмитента вашей карты.
+                </p>
+                <button class="modal-button" onclick="closeModal(event, 'payment')">ок</button>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="notes" onclick="closeModal(event, 'notes')">
+        <div class="modal-content" onclick="stopAscoat(event)">
+            <div class="modal-area">
+                <h3>Что нужно знать:</h3>
+                <p class="modal-text">1. Номер вашей кредитной карты;</p>
+                <p class="modal-text">2. Срок окончания действия вашей кредитной карты, месяц/год;</p>
+                <p class="modal-text">3. CVV код для карт Visa / CVC код для Master Card: 3 последние цифры на полосе для подписи на обороте карты.</p>
+                <p class="modal-text">
+                    * Все операции с банковскими картами проводятся в соответствии с требованиями VISA International и MasterCard Worldwide. Безопасность платежей гарантируется использованием протокола SSL для передачи конфиденциальной информации.
+                    Для оплаты (ввода реквизитов Вашей карты) Вы будете перенаправлены на платежный шлюз ПАО СБЕРБАНК. Соединение с платежным шлюзом и передача информации осуществляется в защищенном режиме с использованием протокола шифрования SSL. В случае, если Ваш банк поддерживает технологию безопасного проведения интернет-платежей Verified By Visa или MasterCard SecureCode, для проведения платежа также может потребоваться ввод специального пароля. Настоящий сайт поддерживает 256-битное шифрование. Конфиденциальность сообщаемой персональной информации обеспечивается ПАО СБЕРБАНК. Введенная информация не будет предоставлена третьим лицам за исключением случаев, предусмотренных законодательством РФ. Проведение платежей по банковским картам осуществляется в строгом соответствии с требованиями платежных систем МИР, Visa Int. и MasterCard Europe Sprl.
+                </p>
+                <button class="modal-button" onclick="closeModal(event, 'notes')">ок</button>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="account_payment" onclick="closeModal(event, 'account_payment')">
+        <div class="modal-content" onclick="stopAscoat(event)">
+            <div class="modal-area">
+                <p class="modal-text">
+                    Если Вы являетесь юридическим лицом, при оформлении заказа Вы сможете распечатать счет.
+                </p>
+                <p class="modal-text">После оформления заказа с вами свяжется наш менеджер.</p>
+                <button class="modal-button" onclick="closeModal(event, 'account_payment')">ок</button>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="requisites" onclick="closeModal(event, 'requisites')">
+        <div class="modal-content" onclick="stopAscoat(event)">
+            <div class="modal-area">
+                <ul class="payment-info modal-text">
+                    <li>Номер счёта: 40702810938230006590</li>
+                    <li>Название: ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ"ИНТЕГРАЦИЯ"</li>
+                    <li>ИНН: 6679152491</li>
+                    <li>КПП: 667901001</li>
+                    <li>Банк: ФИЛИАЛ "ЕКАТЕРИНБУРГСКИЙ" АО "АЛЬФА-БАНК"</li>
+                    <li>БИК: 046577964</li>
+                </ul>
+                <button class="modal-button" onclick="closeModal(event, 'requisites')">ок</button>
+            </div>
+        </div>
+    </div>
+    <script src="scripts/modal.js"></script>
+</body>
+</html>
